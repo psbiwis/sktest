@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Axis Compétences - Accueil</title>
+    <meta name="description" content="Site officiel Axis Compétences - Formation, services et accompagnement professionnel">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f7f7f7;
+            color: #333;
+        }
+
+        header {
+            background: #0d6efd;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 22px;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1527430253228-e93688616381') center/cover no-repeat;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background: #ffc107;
+            color: black;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: #e0a800;
+        }
+
+        .section {
+            padding: 60px 50px;
+            background: white;
+        }
+
+        .section h3 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 28px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h4 {
+            margin: 15px 0 10px;
+        }
+
+        footer {
+            background: #212529;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Axis Compétences</h1>
+    <nav>
+        <a href="#">Accueil</a>
+        <a href="#">Services</a>
+        <a href="#">Formations</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Développez vos compétences avec nous</h2>
+        <p>Formations, accompagnement et solutions professionnelles pour votre réussite</p>
+        <a href="#" class="btn">Commencer maintenant</a>
+    </div>
+</section>
+
+<section class="section">
+    <h3>Nos Services</h3>
+
+    <div class="services">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692" alt="Formation">
+            <h4>Formations Professionnelles</h4>
+            <p>Des cours pratiques pour développer vos compétences digitales et professionnelles.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Consulting">
+            <h4>Consulting & Coaching</h4>
+            <p>Accompagnement personnalisé pour vos projets et votre carrière.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" alt="Digital">
+            <h4>Solutions Digitales</h4>
+            <p>Création de sites web, automatisation et outils numériques.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background:#f1f1f1;">
+    <h3>Pourquoi nous choisir ?</h3>
+    <p style="max-width:800px;margin:auto;text-align:center;font-size:18px;">
+        Axis Compétences vous offre des solutions innovantes, une expertise professionnelle et un accompagnement complet pour garantir votre succès.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Axis Compétences - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
